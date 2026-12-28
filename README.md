@@ -1,6 +1,8 @@
-<div data-importer="border">
-  <img style="100%" src="/design/github-header-banner3.png"  />
-</div>
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;My+Name+is+Qody...;Nice+to+meet+you!&center=true&size=30">
+  </a>
+</h1>
 
 ###
 
