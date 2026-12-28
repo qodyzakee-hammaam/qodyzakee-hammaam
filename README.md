@@ -103,16 +103,17 @@
 
 ###
 
-<div data-importer="border" align="center">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=134&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=onedark"  />
+<div align="center">
+  <p Kode berlisensi MIT. Gambar milik pemegang hak ciptanya masing-masing dan tidak termasuk dalam lisensi ini.>
+  <a href="https://github.com/qodyzakee-hammaam/qodyzakee-hammaam/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
+  </a>
 </div>
 
 ###
 
-<div align="center">
-  <a href="https://github.com/qodyzakee-hammaam/qodyzakee-hammaam/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
-  </a>
+<div data-importer="border" align="center">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=134&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=onedark"  />
 </div>
 
 ###
