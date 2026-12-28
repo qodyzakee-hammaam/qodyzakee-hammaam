@@ -108,3 +108,11 @@
 </div>
 
 ###
+
+<div align="center">
+  <a href="https://github.com/qodyzakee-hammaam/qodyzakee-hammaam/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
+  </a>
+</div>
+
+###
