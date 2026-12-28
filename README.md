@@ -4,9 +4,11 @@
 
 ###
 
-<div data-importer="image" align="center">
-  <img data-importer="image" width="150" height="150" alt="foto profil"
-       src="https://wsrv.nl/?url=raw.githubusercontent.com/qodyzakee-hammaam/qodyzakee-hammaam/main/design/vanitas.jpeg&w=300&h=300&fit=cover&mask=circle&output=png" />
+<div align="center">
+  <picture>
+    <img width="150" height="150" alt="foto profil"
+         src="https://wsrv.nl/?url=raw.githubusercontent.com/qodyzakee-hammaam/qodyzakee-hammaam/main/design/vanitas.jpeg&w=300&h=300&fit=cover&mask=circle&output=png" />
+  </picture>
 </div>
 
 ###
